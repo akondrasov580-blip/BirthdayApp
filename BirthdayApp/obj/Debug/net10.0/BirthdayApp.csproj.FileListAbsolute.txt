@@ -1,0 +1,14 @@
+C:\Users\user\Desktop\BirthdayApp_v4\BirthdayApp\BirthdayApp\bin\Debug\net10.0\BirthdayApp.exe
+C:\Users\user\Desktop\BirthdayApp_v4\BirthdayApp\BirthdayApp\bin\Debug\net10.0\BirthdayApp.deps.json
+C:\Users\user\Desktop\BirthdayApp_v4\BirthdayApp\BirthdayApp\bin\Debug\net10.0\BirthdayApp.runtimeconfig.json
+C:\Users\user\Desktop\BirthdayApp_v4\BirthdayApp\BirthdayApp\bin\Debug\net10.0\BirthdayApp.dll
+C:\Users\user\Desktop\BirthdayApp_v4\BirthdayApp\BirthdayApp\bin\Debug\net10.0\BirthdayApp.pdb
+C:\Users\user\Desktop\BirthdayApp_v4\BirthdayApp\BirthdayApp\obj\Debug\net10.0\BirthdayApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\BirthdayApp_v4\BirthdayApp\BirthdayApp\obj\Debug\net10.0\BirthdayApp.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\BirthdayApp_v4\BirthdayApp\BirthdayApp\obj\Debug\net10.0\BirthdayApp.AssemblyInfo.cs
+C:\Users\user\Desktop\BirthdayApp_v4\BirthdayApp\BirthdayApp\obj\Debug\net10.0\BirthdayApp.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\BirthdayApp_v4\BirthdayApp\BirthdayApp\obj\Debug\net10.0\BirthdayApp.dll
+C:\Users\user\Desktop\BirthdayApp_v4\BirthdayApp\BirthdayApp\obj\Debug\net10.0\refint\BirthdayApp.dll
+C:\Users\user\Desktop\BirthdayApp_v4\BirthdayApp\BirthdayApp\obj\Debug\net10.0\BirthdayApp.pdb
+C:\Users\user\Desktop\BirthdayApp_v4\BirthdayApp\BirthdayApp\obj\Debug\net10.0\BirthdayApp.genruntimeconfig.cache
+C:\Users\user\Desktop\BirthdayApp_v4\BirthdayApp\BirthdayApp\obj\Debug\net10.0\ref\BirthdayApp.dll
